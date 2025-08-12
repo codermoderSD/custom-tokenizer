@@ -1,6 +1,6 @@
 # Custom Tokenizer
 
-A simple hardcoded tokenizer in JavaScript for converting text to token IDs (encode) and token IDs back to text (decode).
+A simple hardcoded tokenizer in JavaScript for converting a fixed set of text to token IDs (encode) and token IDs back to text (decode).
 Supports special tokens `<PAD>`, `<UNK>`, `<SOS>`, `<EOS>`.
 
 - Hardcoded vocabulary for predictable results
