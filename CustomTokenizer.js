@@ -30,3 +30,5 @@ class TikTokenizer {
             .join(" ");
     }
 }
+
+module.exports = TikTokenizer;
