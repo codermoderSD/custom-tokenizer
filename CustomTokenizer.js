@@ -1,4 +1,4 @@
-class TikTokenizer {
+class CustomTokenizer {
     constructor() {
         this.vocab = {
             "<PAD>": 0,
@@ -31,4 +31,4 @@ class TikTokenizer {
     }
 }
 
-module.exports = TikTokenizer;
+module.exports = CustomTokenizer;

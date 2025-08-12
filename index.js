@@ -1,6 +1,6 @@
-const TikTokenize = require("./CustomTokenizer");
+const CustomTokenizer = require("./CustomTokenizer");
 
-const tk = new TikTokenize();
+const tk = new CustomTokenizer();
 const sentence = "<SOS> Attention is all you need <EOS>";
 
 // Encoding the sentence
